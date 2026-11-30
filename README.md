@@ -30,7 +30,7 @@
 
 ## What is VLabs?
 
-VLabs is a browser-based platform that recreates real electronics lab sessions as interactive 3D experiences. Students can place components on a virtual breadboard, wire them step by step, read theory, run simulations, and follow the full **aim → theory → apparatus → procedure → observations → conclusion** flow — all without touching any hardware.
+VLabs is a browser based platform that recreates real electronics lab sessions as interactive 3D experiences. Students can place components on a virtual breadboard, wire them step by step, read theory, run simulations, and follow the full **aim → theory → apparatus → procedure → observations → conclusion** flow — all without touching any hardware.
 
 Every 3D component — breadboard, resistor, LED, IC, capacitor, wire — is built from **raw Three.js geometry**. No GLTF models. No black-box 3D engines. Every pin, copper strip, and colour band is procedurally generated code you can read and understand.
 
